@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.AlQuran" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/emerald_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/gold_primary</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="android:statusBarColor">@color/emerald_dark</item>
+        <item name="android:navigationBarColor">@color/emerald_dark</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+
+    </style>
+
+    <style name="Theme.AlQuran" parent="Base.Theme.AlQuran" />
+
+    <style name="Theme.AlQuran.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/emerald_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_quran</item>
+        <item name="postSplashScreenTheme">@style/Theme.AlQuran</item>
+    </style>
+
+</resources>

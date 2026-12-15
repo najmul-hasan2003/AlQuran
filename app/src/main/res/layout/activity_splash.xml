@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/footerText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <FrameLayout
+            android:id="@+id/logoContainer"
+            android:layout_width="136dp"
+            android:layout_height="136dp"
+            android:background="@drawable/bg_splash_emblem"
+            android:elevation="12dp">
+
+            <ImageView
+                android:layout_width="92dp"
+                android:layout_height="92dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_splash_quran"
+                android:contentDescription="Al-Quran Emblem"
+                android:importantForAccessibility="no"/>
+
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/bismillahText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+            android:textColor="#F4CF70"
+            android:textSize="26sp"
+            android:fontFamily="serif"
+            android:gravity="center"/>
+
+        <View
+            android:layout_width="76dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="18dp"
+            android:background="#D9AD4F"/>
+
+        <TextView
+            android:id="@+id/appName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="✦  AL-QURAN  ✦"
+            android:textColor="#F4CF70"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.18"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/appSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="পবিত্র আল-কুরআন"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/editionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="পড়ুন, বুঝুন এবং জীবনে ধারণ করুন"
+            android:textColor="#E2D4B7"
+            android:textSize="15sp"
+            android:letterSpacing="0.03"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/footerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:text="সংস্করণ ১.০.০  •  ডিজিটাল কুরআন"
+        android:textColor="#88D6AD59"
+        android:textSize="12sp"
+        android:letterSpacing="0.05"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

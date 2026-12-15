@@ -1,0 +1,74 @@
+QURAN DATA SOURCES AND ATTRIBUTION
+
+========================================
+1. ARABIC QURAN TEXT
+========================================
+
+Source: Tanzil Project
+Website: https://tanzil.net
+Text: Uthmani Quran Text
+Version: 1.1
+License: Creative Commons Attribution 3.0
+
+Copyright (C) 2007-2021 Tanzil Project
+
+TERMS OF USE:
+
+- Verbatim copying and distribution are permitted.
+- Changing the Quran text is not allowed.
+- Tanzil Project must be clearly credited.
+- A link to https://tanzil.net must be provided.
+- This copyright notice must be preserved.
+
+========================================
+2. QURAN METADATA
+========================================
+
+Source: Tanzil Project
+Website: https://tanzil.net
+
+Surah, Juz and Ayah metadata must be
+verified against the original source.
+
+========================================
+3. BANGLA TRANSLATION
+========================================
+
+Source: Not finalized.
+
+Do not add any translation until:
+- Publisher is identified.
+- Exact edition and version are confirmed.
+- Redistribution permission is verified.
+- Original transcript information is preserved.
+
+QuranEnc:
+https://quranenc.com
+
+========================================
+4. BANGLA PRONUNCIATION
+========================================
+
+Source: Not finalized.
+
+Only verified pronunciation data may be used.
+Never generate or guess pronunciation.
+
+========================================
+5. BANGLA TAFSIR / SUMMARY
+========================================
+
+Source: Not finalized.
+
+Only verified Tafsir-based content may be used.
+
+========================================
+ACCURACY POLICY
+========================================
+
+- Never modify the original Arabic Quran text.
+- Never invent missing Ayahs.
+- Never guess Juz numbers.
+- Never invent translations or pronunciations.
+- Verify all 114 Surahs and 30 Juz.
+- Preserve all source and license information.

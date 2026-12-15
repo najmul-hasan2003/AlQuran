@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rub el Hizb 8-Pointed Star Frame Silhouette -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,26 L61,33 L71,26 L71,36 L81,36 L74,44 L81,54 L74,64 L81,72 L71,72 L71,82 L61,75 L54,82 L47,75 L37,82 L37,72 L27,72 L34,64 L27,54 L34,44 L27,36 L37,36 L37,26 L47,33 Z"/>
+
+    <!-- Rehal Stand & Open Quran Silhouette -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,41 C45,34 33,34 25,39 L25,64 C35,59 46,60 54,67 C62,60 73,59 83,64 L83,39 C75,34 63,34 54,41 Z"/>
+
+</vector>

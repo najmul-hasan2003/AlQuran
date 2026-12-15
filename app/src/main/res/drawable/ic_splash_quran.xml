@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gold Quran Cover -->
+    <path
+        android:fillColor="#D6AD59"
+        android:pathData="M54,35 C43,27 27,27 14,34 L14,73 C28,67 43,68 54,77 Z"/>
+
+    <path
+        android:fillColor="#E8C77E"
+        android:pathData="M54,35 C65,27 81,27 94,34 L94,73 C80,67 65,68 54,77 Z"/>
+
+    <!-- Open Pages -->
+    <path
+        android:fillColor="#FFF1C9"
+        android:pathData="M18,37 C31,32 43,34 51,40 L51,71 C41,65 29,64 18,69 Z"/>
+
+    <path
+        android:fillColor="#FFF1C9"
+        android:pathData="M57,40 C65,34 77,32 90,37 L90,69 C79,64 67,65 57,71 Z"/>
+
+    <!-- Page Details -->
+    <path
+        android:strokeColor="#B58A3C"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M23,43 C33,40 42,42 47,46 M23,50 C33,47 42,49 47,53 M23,57 C33,54 42,56 47,60"/>
+
+    <path
+        android:strokeColor="#B58A3C"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M61,46 C67,42 76,40 85,43 M61,53 C67,49 76,47 85,50 M61,60 C67,56 76,54 85,57"/>
+
+    <!-- Quran Spine -->
+    <path
+        android:strokeColor="#B58A3C"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,35 L54,77"/>
+
+    <!-- Golden Stand -->
+    <path
+        android:strokeColor="#D6AD59"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,77 L54,86 M40,89 L68,89 M40,89 L32,96 M68,89 L76,96 M32,96 L76,96"/>
+
+    <!-- Decorative Top Ornament -->
+    <path
+        android:fillColor="#E8C77E"
+        android:pathData="M54,19 L58,25 L54,31 L50,25 Z"/>
+
+</vector>

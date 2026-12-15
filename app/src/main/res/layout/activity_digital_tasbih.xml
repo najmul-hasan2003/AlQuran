@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tasbihRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <!-- Header -->
+
+    <LinearLayout
+        android:id="@+id/tasbihHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/emerald_dark"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/white"
+            android:padding="9dp"
+            android:contentDescription="ফিরে যান"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="ডিজিটাল তাসবিহ"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <View
+            android:layout_width="42dp"
+            android:layout_height="42dp"/>
+
+    </LinearLayout>
+
+    <!-- Main Content -->
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:padding="18dp"
+        app:layout_constraintTop_toBottomOf="@id/tasbihHeader"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Tasbih Display -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="سُبْحَانَ اللَّهِ"
+                android:textColor="@color/emerald_primary"
+                android:textSize="25sp"
+                android:fontFamily="serif"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="তাসবিহ গণনা করুন"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="14sp"/>
+
+            <!-- Counter Circle -->
+
+            <FrameLayout
+                android:layout_width="260dp"
+                android:layout_height="260dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_tasbih_circle"
+                android:elevation="5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tasbihCountText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="০"
+                        android:textColor="@color/emerald_dark"
+                        android:textSize="64sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif"/>
+
+                    <View
+                        android:layout_width="70dp"
+                        android:layout_height="2dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@color/gold_primary"/>
+
+                    <TextView
+                        android:id="@+id/tasbihGoalText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="লক্ষ্য: ১০০"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="17sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tasbihRemainingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="বাকি: ১০০"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textSize="13sp"/>
+
+                </LinearLayout>
+
+            </FrameLayout>
+
+            <!-- Goal Setting -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/bg_search">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎯  তাসবিহের লক্ষ্য নির্ধারণ"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="15sp"
+                    android:textStyle="bold"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <EditText
+                        android:id="@+id/goalEditText"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_search"
+                        android:hint="লক্ষ্য লিখুন"
+                        android:inputType="number"
+                        android:singleLine="true"
+                        android:gravity="center"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textColorHint="?attr/colorOnSurfaceVariant"
+                        android:textSize="16sp"
+                        android:padding="8dp"/>
+
+                    <Button
+                        android:id="@+id/setGoalButton"
+                        android:layout_width="100dp"
+                        android:layout_height="50dp"
+                        android:layout_marginStart="10dp"
+                        android:text="Set"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/emerald_primary"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Count Button -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/countButton"
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_marginTop="28dp"
+                android:text="গণনা করুন"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/emerald_primary"
+                app:cornerRadius="100dp"
+                app:strokeColor="@color/gold_primary"
+                app:strokeWidth="5dp"
+                app:icon="@android:drawable/ic_input_add"
+                app:iconGravity="textTop"
+                app:iconSize="38dp"
+                app:iconTint="@color/gold_light"/>
+
+            <!-- Reset Button -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/resetButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="24dp"
+                android:text="↻  রিসেট"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/emerald_dark"
+                android:backgroundTint="#E4F4E9"
+                app:cornerRadius="16dp"
+                app:strokeColor="@color/emerald_primary"
+                app:strokeWidth="1dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
